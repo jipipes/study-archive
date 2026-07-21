@@ -24,12 +24,13 @@ While some of this content may not be directly useful to you, I hope that at lea
 ---
 
 #### DevOps
+- [pip vs. poetry 의존성 관리](./DevOps/pip-vs-poetry.md)
 
 ---
 
 #### Server & SRE
 
-___
+---
 
 #### Languages
 
