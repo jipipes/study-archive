@@ -41,6 +41,8 @@ While some of this content may not be directly useful to you, I hope that at lea
 ---
 
 #### Network
+- [IP, Subnet, Routing](./Network/ip_subnet_routing.md)
+- [Port, TCP 연결 및 접속 오류](./Network/port_tcp_connection.md)
 
 ---
 
